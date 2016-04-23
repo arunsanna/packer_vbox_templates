@@ -1,9 +1,6 @@
-# Created by https://www.gitignore.io/api/packer
-
-### Packer ###
 # Cache objects
+/centos65/centos-6-5-x64-virtualbox.box
 packer_cache/
-
-# For built boxes
 *.box
 *.*~
+.idea/
